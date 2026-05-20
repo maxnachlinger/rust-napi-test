@@ -1,5 +1,5 @@
 {
-  "name": "@napi-rs/package-template",
+  "name": "rust-nap-test",
   "version": "1.0.0",
   "description": "Template project for writing node package with napi-rs",
   "main": "index.js",
@@ -23,7 +23,7 @@
     "browser.js"
   ],
   "napi": {
-    "binaryName": "package-template",
+    "binaryName": "rust_napi_test",
     "targets": [
       "x86_64-pc-windows-msvc",
       "x86_64-apple-darwin",
@@ -61,8 +61,7 @@
     "prepublishOnly": "napi prepublish -t npm",
     "test": "ava",
     "preversion": "napi build --platform && git add .",
-    "version": "napi version",
-    "prepare": "husky"
+    "version": "napi version"
   },
   "devDependencies": {
     "@emnapi/core": "^1.5.0",
@@ -73,7 +72,6 @@
     "@tybys/wasm-util": "^0.10.0",
     "ava": "^8.0.0",
     "chalk": "^5.6.2",
-    "husky": "^9.1.7",
     "lint-staged": "^17.0.0",
     "npm-run-all2": "^8.0.4",
     "oxlint": "^1.14.0",
@@ -113,5 +111,7 @@
     "singleQuote": true,
     "arrowParens": "always"
   },
-  "packageManager": "yarn@4.14.1"
+  "dependencies": {
+    "@napi-rs/package-template": "^1.0.0"
+  }
 }
