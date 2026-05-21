@@ -92,6 +92,7 @@
     "arrowParens": "always"
   },
   "dependencies": {
+    "@monstermann/tinybench-pretty-printer": "^0.3.0",
     "@napi-rs/package-template": "^1.0.0"
   }
 }
