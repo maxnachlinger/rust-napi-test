@@ -9,8 +9,8 @@ version = "0.1.0"
 crate-type = ["cdylib"]
 
 [dependencies]
-napi = "3.12.7"
-napi-derive = "3.6.8"
+napi = "3.18.0"
+napi-derive = "3.9.0"
 
 [build-dependencies]
 napi-build = "2"
